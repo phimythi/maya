@@ -34,3 +34,4 @@ TAVG - Température moyenne.
 TMIN - Température
 minimale MDPR - Total des précipitations sur plusieurs jours (à utiliser avec DAPR et DWPR, si disponible)
 TSUN - Ensoleillement total pour la période
+my
