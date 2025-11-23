@@ -1,0 +1,36 @@
+Lieux	Californie (FIPS:06)
+Drapeaux(s) personnalisé(s)	Nom de la station
+Unités	Standard
+Types de données	WT03 - Tonnerre
+WT04 - Grésil, grésil, grésil, granule de neige ou petite grêle »
+PRCP - Précipitations
+WT05 - Grêle (peut inclure une petite grêle)
+WT06 - Glaçure ou rime WT07 - Poussière, cendres volcaniques, poussière soufflée, sable soufflé ou obstruction
+par soufflage WT08 - Fumée ou brume
+
+WT09 - Poudrerie ou dérive de neige
+WT10 - Tornade, trombe marine ou nuage en entonnoir »
+WT11 - Vents
+forts ou destructeurs TMAX - Température
+maximale WT13 - Brume
+SN32 - Température minimale du sol avec couvre-sol nu à 10 cm de profondeur SN33 - Température minimale du sol avec couvre-sol nu à 20 cm de profondeur
+
+WDMV - Mouvement
+total du vent SX33 - Température maximale du sol avec couvre-sol nu à 20 cm de profondeur SX32 - Température maximale du sol avec couvre-sol nu à 10 cm de profondeur
+
+WT14 - Bruine WT16 - Pluie (peut inclure pluie verglaçante, bruine et bruine
+verglaçante) »
+TOBS - Température au moment de l’observation
+WT17 - Pluie
+verglaçante WT18 - Neige, granules de neige, grains de neige ou cristaux de glace WT19 - Source inconnue de précipitations
+AWND - Vitesse
+moyenne du vent WT21 - Brouillard au sol WT22 - Brouillard de glace ou brouillard verglaçant WT01 - Brouillard, brouillard de glace ou brouillard
+verglaçant (peut inclure le brouillard épais) WT02 - Brouillard épais ou brouillard verglaçant (pas toujours distingué du brouillard
+
+)
+
+PSUN - Pourcentage quotidien d’ensoleillement possible pour la période
+TAVG - Température moyenne.
+TMIN - Température
+minimale MDPR - Total des précipitations sur plusieurs jours (à utiliser avec DAPR et DWPR, si disponible)
+TSUN - Ensoleillement total pour la période
